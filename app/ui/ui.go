@@ -1,4 +1,4 @@
-//go:build windows || darwin
+//go:build darwin
 
 // package ui implements a chat interface for Ollama
 package ui
